@@ -47,6 +47,7 @@ common:
   edit: Editar
   update: Actualizar
   save: Guardar
+  search-input: Buscar
   save-changes: Guardar Cambios
   delete: Eliminar
   delete-selected: Eliminar Seleccionados
@@ -2654,19 +2655,19 @@ install:
   failed-message-sent: ¡La instalación falló! Haz clic en el botón de abajo para reintentar
     la instalación.
   retry-install: Reintentar instalación
-  start-install: Iniciar instalación
+  start-install: Iniciar instalació línea
 
-layout:
-  header:
-    menus:
-      organization:
-        settings: Configuración de la organización
-        create-or-join: Crear o unirse a organizaciones
-        explore-extensions: Explorar extensiones
-      user:
-        view-profile: Ver perfil
-        keyboard-shortcuts: Mostrar atajos de teclado
-        changelog: Registro de cambios
+service-rate:
+  fields:
+    max-distance-unit: Unidad de distancia máxima
+    no-rate-fees: No se definieron tarifas de tasa
+    no-per-drop-fees: No se definieron tarifas por entrega
+    calculation-formula: Fórmula de cálculo
+    algorithm-code: Código del algoritmo
+    no-parcel-fees: No se configuraron tarifas de paquetes
+    cash-on-delivery: Pago contra entrega (COD)
+    not-configured: No configurado
+    peak-hours-surcharge: Recargo por horas pico
 
 metadata-editor:
   filter_keys: Filtrar claves…
